@@ -1,1 +1,3 @@
 Welcome to the dnote wiki!
+
+[[Note Structure]]
