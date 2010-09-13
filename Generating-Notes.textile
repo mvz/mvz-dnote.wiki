@@ -6,26 +6,26 @@ As you can see the command-line interface is quite straight-forward.
   Usage: dnote [OPTIONS] path1 [path2 ...]
 
   OUTPUT FORMAT: (choose one)
-        --gnu                        Plain text format (default)
-        --rdoc                       RDoc comment format
-        --markdown                   Markdown wiki format
-        --soap                       SOAP XML envelope format
-        --xoxo                       XOXO microformat format
-        --xml                        XML markup format
-        --html                       HTML markup format
-        --yaml                       YAML serialization format
-        --json                       JSON serialization format
-    -t, --template FILE              Use a custom Erb template
+          --gnu                        Plain text format (default)
+          --rdoc                       RDoc comment format
+          --markdown                   Markdown wiki format
+          --soap                       SOAP XML envelope format
+          --xoxo                       XOXO microformat format
+          --xml                        XML markup format
+          --html                       HTML markup format
+          --yaml                       YAML serialization format
+          --json                       JSON serialization format
+      -t, --template FILE              Use a custom Erb template
 
   OTHER OPTIONS:
-        --label                      labels to collect
-        --title [TITLE]              title to use in headers
-    -o, --output [PATH]              name of file (w/o extension) or directory
+          --label                      labels to collect
+          --title [TITLE]              title to use in headers
+      -o, --output [PATH]              name of file (w/o extension) or directory
 
   STANDARD OPTIONS:
-        --debug                      debug mode
-    -n, --dryrun                     do not actually write to disk
-    -h, --help                       show this help information
+          --debug                      debug mode
+      -n, --dryrun                     do not actually write to disk
+      -h, --help                       show this help information
 </pre>
 
 The default path is <code>**/*.rb</code> and the default format <code>--rdoc</code>.
