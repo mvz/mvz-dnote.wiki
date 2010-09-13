@@ -1,3 +1,5 @@
+h2. Command-line Interface
+
 As you can see the command-line interface is quite straight-forward.
 
 <pre>
@@ -21,7 +23,11 @@ As you can see the command-line interface is quite straight-forward.
       -h, --help                       show this help information
 </pre>
 
-The default path is **/*.rb and the default format --rdoc. Here is an example of DNote's current notes in RDoc format:
+The default path is <code>**/*.rb</code> and the default format <code>--rdoc</code>.
+
+h2. Example Output
+
+As you can see by the command help a variety of formats are available. HTML is especially nice if you would like to publish your project's notes online. Here is an example of D'Note's own notes in RDoc format:
 
 <pre>
   = Development Notes
@@ -42,4 +48,4 @@ The default path is **/*.rb and the default format --rdoc. Here is an example of
   (4 TODOs)
 </pre>
 
-As you can see by the command help a variety of formats are available, here are examples of the XML, HTML and YAML formats.
+Notice the line numbers for each note is given in parenthesis, making it easy to track down in own code.
