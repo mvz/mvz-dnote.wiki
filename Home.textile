@@ -1,3 +1,5 @@
-Welcome to the dnote wiki!
+Developer's take note! All those TODO: and FIXME: notes floating around your source code are rotting away. They are trapped and in desparate need of your attention.
+
+Not to fret. D'Note can help you liberate them. D'Note scans source code for labeled comments, collects, collates and sorts them, and then returns them in a format of your choosing.
 
 [[Note Structure]]
