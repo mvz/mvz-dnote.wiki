@@ -1,3 +1,5 @@
+<b>NOTE: This is a preliminary implementation and will change a bit as it is improved.</b>
+
 In your Rakefile add something along the following lines.
 
 <pre>
@@ -11,5 +13,3 @@ In your Rakefile add something along the following lines.
 </pre>
 
 The <code>index</code> is a special format that is the same as <code>html</code> but saves to <code>index.html</code> file.
-
-<b>Note this is a preliminary implementation is will change a bit as it is improved.</b>
