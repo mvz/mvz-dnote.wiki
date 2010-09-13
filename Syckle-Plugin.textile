@@ -4,7 +4,7 @@ If you use the Syckle project work-flow management tool, DNote provides a plugin
   ---
   dnote:
     service: dnote
-    files: lib/**/*.rb
+    files: **/*.rb
     labels: [ TODO, FIXME, OPTIMIZE, DEPRECATE ]
     formats: html
     output: log/dnote/
