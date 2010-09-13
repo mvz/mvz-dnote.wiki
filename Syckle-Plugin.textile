@@ -8,6 +8,7 @@ If you use the Syckle project work-flow management tool, DNote provides a plugin
     labels: [ TODO, FIXME, OPTIMIZE, DEPRECATE ]
     formats: index
     output: log/dnote/
+    title: Developer's Notes
 </pre>
 
 <code>index</code> if a special format that is the same as <code>html</code>, but saves the file as <code>index.html</code>, instead of <code>notes.html</code>.
