@@ -7,7 +7,7 @@ h2. Quick Start
 <pre>
   $ sudo gem install dnote
   $ cd myproject
-  $ dnote --html --output log/dnote/ lib/**/*.rb
+  $ dnote --html --output log/dnote/index.html lib/**/*.rb
   $ xdg-open log/dnote/index.html
 </pre>
 
