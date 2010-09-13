@@ -12,14 +12,14 @@ D'Note scans for the common noting pattern used by develepors of many laguages o
   # TODO description ...
 </pre>
 
-3) Any note that requires more than one line must remain flush to the left margin (the margin is set by the first line). This is done because RDoc will mistake the note for a <pre> block if it is indented.
+3) Any note that requires more than one line must remain flush to the left margin (the margin is set by the first line). This is done because RDoc will mistake the note for a &lt;pre&gt; block if it is indented.
 
 <pre>
   # LABEL: description ...
   # continue ...
 </pre>  
 
-4) An alternative to the limitation of the last rule is to indent the whole note, making it a <pre> block. Then the text layout is free-form.
+4) An alternative to the limitation of the last rule is to indent the whole note, making it a &lt;pre&gt; block. Then the text layout is free-form.
 
 <pre>
   # This is a description of something...
