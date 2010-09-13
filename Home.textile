@@ -3,3 +3,4 @@ Developer's take note! All those TODO: and FIXME: notes floating around your sou
 Not to fret. D'Note can help you liberate them. D'Note scans source code for labeled comments, collects, collates and sorts them, and then returns them in a format of your choosing.
 
 [[Note Structure]]
+[[Generating Notes]]
