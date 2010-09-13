@@ -3,36 +3,36 @@ h2. Command-line Interface
 As you can see the command-line interface is quite straight-forward.
 
 <pre>
-  Usage: dnote [OPTIONS] path1 [path2 ...]
+  USAGE:
+
+    dnote [OPTIONS] path1 [path2 ...]
 
   OUTPUT FORMAT: (choose one)
-          --gnu                        Plain text format (default)
-          --rdoc                       RDoc comment format
-          --markdown                   Markdown wiki format
-          --soap                       SOAP XML envelope format
-          --xoxo                       XOXO microformat format
-          --xml                        XML markup format
-          --html                       HTML markup format
-          --yaml                       YAML serialization format
-          --json                       JSON serialization format
-      -t, --template FILE              Use a custom Erb template
+      -f, --format NAME                select a format [text]
+      -c, --custom FILE                use a custom ERB template
+          --file                       shortcut for text/file format
+          --list                       shortcut for text/list format
 
   OTHER OPTIONS:
-          --label                      labels to collect
-          --title [TITLE]              title to use in headers
-      -o, --output [PATH]              name of file or directory
-
-  STANDARD OPTIONS:
-          --debug                      debug mode
+      -l, --label LABEL                labels to collect
+          --[no-]colon                 match labels with/without colon suffix
+      -x, --exclude PATH               exclude file or directory
+      -i, --ignore NAME                ignore based on any part of the pathname
+      -t, --title TITLE                title to use in header
+      -o, --output PATH                name of file or directory
       -n, --dryrun                     do not actually write to disk
+          --debug                      debug mode
+
+  COMMAND OPTIONS:
+      -T, --templates                  list available format templates
       -h, --help                       show this help information
 </pre>
 
-The default path is <code>**/*.rb</code> and the default format <code>--rdoc</code>.
+The default path is <code>**/*.rb</code> and the default format <code>-f rdoc</code>.
 
 h2. Example Output
 
-As you can see by the command help a variety of formats are available. HTML is especially nice if you would like to publish your project's notes online. Here is an example of D'Note's own notes in RDoc format:
+Using the <code>-T</code> optoion you can see that DNote provides a variety of formats. HTML is especially nice if you would like to publish your project's notes online. Here is an example of DNote's own notes in RDoc format:
 
 <pre>
   = Development Notes
