@@ -20,7 +20,7 @@ As you can see the command-line interface is quite straight-forward.
   OTHER OPTIONS:
           --label                      labels to collect
           --title [TITLE]              title to use in headers
-      -o, --output [PATH]              name of file (w/o extension) or directory
+      -o, --output [PATH]              name of file or directory
 
   STANDARD OPTIONS:
           --debug                      debug mode
