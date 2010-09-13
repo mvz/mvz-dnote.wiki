@@ -1,4 +1,4 @@
-If you use the Syckle project work-flow management tool, DNote provides a plugin you can use to automate during the <tt>document</tt> phase. Here's the entry template with default values (i.e. you don't need to supply the entry if the default already matches your needs).
+If you use the Syckle project work-flow management tool, DNote provides a plugin you can use to automate during the <tt>document</tt> phase. Here's the Syckfile entry template with default values (i.e. you don't need to supply a field if the default already matches your needs).
 
 <pre>
   ---
