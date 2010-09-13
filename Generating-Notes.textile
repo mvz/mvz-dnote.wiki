@@ -1,6 +1,6 @@
 h2. Command-line Interface
 
-As you can see the command-line interface is quite straight-forward.
+The command-line interface is fairly straight-forward.
 
 <pre>
   USAGE:
