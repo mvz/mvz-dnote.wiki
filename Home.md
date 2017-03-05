@@ -15,7 +15,6 @@ Follow the links below for a more comprehensive overview of D'Note's functionali
 
 * [[Note Structure]]
 * [[Generating Notes]]
-* [[Syckle Plugin]]
 * [[Rake Task]]
 
 Now that you know all about D'Note... well what are you waiting for? Go get those notes out where you can see them!
