@@ -2,7 +2,6 @@
 
 In your Rakefile add something along the following lines.
 
-<pre>
     require 'plugins/dnote/rake/task'
 
     DNoteTask.new do |d|
@@ -10,6 +9,5 @@ In your Rakefile add something along the following lines.
       d.output = "log/dnote"
       d.title = "My Developer's Notes"
     end
-</pre>
 
-The <code>index</code> is a special format that is the same as <code>html</code> but saves to <code>index.html</code> file.
+The `index` is a special format that is the same as `html` but saves to `index.html` file.

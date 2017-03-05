@@ -2,16 +2,14 @@ Developer's take note! All those TODO: and FIXME: notes floating around your sou
 
 Not to fret. D'Note is here to provide them liberation. D'Note scans source code for labeled comments, then collects, collates and sorts them, and finally returns them to you in a format of your choosing.
 
-h2. Quick Start
+## Quick Start
 
-<pre>
-  $ sudo gem install dnote
-  $ cd myproject
-  $ dnote --html --output log/dnote/index.html lib/**/*.rb
-  $ xdg-open log/dnote/index.html
-</pre>
+    $ sudo gem install dnote
+    $ cd myproject
+    $ dnote --html --output log/dnote/index.html lib/**/*.rb
+    $ xdg-open log/dnote/index.html
 
-h2. Details
+## Details
 
 Follow the links below for a more comprehensive overview of D'Note's functionality.
 
